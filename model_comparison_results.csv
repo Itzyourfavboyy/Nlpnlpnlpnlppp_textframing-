@@ -1,0 +1,6 @@
+Model,Micro_F1,Macro_F1,Micro_Precision,Micro_Recall,Hamming_Loss
+Majority_baseline,0.047478,0.008815,0.070796,0.035714,0.189381
+A_word_unigram,0.059347,0.016449,0.088496,0.044643,0.187021
+B_word_unigram_bigram,0.053412,0.012003,0.079646,0.040179,0.188201
+C_word_plus_character,0.065282,0.017812,0.097345,0.049107,0.185841
+D_C_plus_balanced_loss,0.080392,0.02755,0.117816,0.061012,0.184464
