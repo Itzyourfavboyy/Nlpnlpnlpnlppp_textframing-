@@ -1,0 +1,8 @@
+# Core dependencies used by the traditional ML notebook
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+joblib
+jupyter
